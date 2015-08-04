@@ -14,6 +14,7 @@ A collection of coding examples and projects to help you learn something new.
 ## Ideas for new topics
 
 + Stored Procedures
++ Functional Programming Case Study
 
 ## License
 This tool is protected by the [GNU General Public License v2](http://www.gnu.org/licenses/gpl-2.0.html).
